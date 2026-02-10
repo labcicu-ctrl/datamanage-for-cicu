@@ -1,0 +1,5 @@
+{
+  "name": "Customer Service Ledger",
+  "description": "A comprehensive customer record management system to track services, rates, taxes, and invoicing with automated monthly financial summaries and AI-powered insights.",
+  "requestFramePermissions": []
+}
